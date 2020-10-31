@@ -11,3 +11,4 @@ s3=s.sygma(iniZ=0.02,hardsetZ=0.02)
 s4=s.sygma(iniZ=0.02,hardsetZ=0.03)
 s5=s.sygma(iniZ=0.02,hardsetZ=0.04)
 ```
+
