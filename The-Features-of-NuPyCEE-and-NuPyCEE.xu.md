@@ -2,4 +2,4 @@ This is the list of my notes of NuPyCEE and NuPyCEE.xu
 
 # The list of notes of sygma
 
-- [The features of *hardsetZ*]()
+- [The features of *hardsetZ*](https://github.com/GuoZiYi-astro/GCE/wiki/The-Features-of-hardsetZ)
