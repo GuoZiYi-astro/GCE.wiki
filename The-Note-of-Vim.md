@@ -1,6 +1,6 @@
 # 教程的学习
 
-这部分内容主要是根据一个我个人非常喜欢的 vim 教程进行学习的笔记，笔记链接为[简明VIM练级攻略](https://coolshell.cn/articles/5426.html)
+这部分内容主要是根据一个我个人非常喜欢的 vim 教程进行学习的笔记，原文链接为[简明VIM练级攻略](https://coolshell.cn/articles/5426.html)
 
 ## 基础操作
 
