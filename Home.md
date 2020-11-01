@@ -2,13 +2,13 @@
 
 This is my dictionary page of the notes in my galactic chemical evolution studying. It's also a work record. 
 
-## My GCE Note list:
+## My GCE Notes List:
 
 - [The features of NuPyCEE and NuPyCEE.xu](https://github.com/GuoZiYi-astro/GCE/wiki/The-Features-of-NuPyCEE-and-NuPyCEE.xu)
 
 
-## My Code Study list:
+## My Code Notes List:
 
--[The study of vim]()
+-[The note of vim]()
 
--[The study of python]()
+-[The note of python]()
