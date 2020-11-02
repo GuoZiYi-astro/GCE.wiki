@@ -9,6 +9,6 @@ This is my dictionary page of the notes in my galactic chemical evolution studyi
 
 ## My Code Notes List:
 
-- [The note of vim]()
+- [The note of vim](https://github.com/GuoZiYi-astro/GCE/wiki/The-Note-of-Vim)
 
 - [The note of python]()
