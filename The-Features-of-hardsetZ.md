@@ -2,6 +2,6 @@ At first, I try to set different *hardsetZ* to test its function in NuPyCEE with
 
 I set some different *hardsetZ*, but it seems that there's nothing wrong with it.
 
-![imf_type='kroupa'](images/N1_hardsetZ_all_totmasses.png)
+![imf_type='kroupa'](images/N1_hardsetZ_allTotmasses.png)
 
 This *totmasses* is either gas or star mass as fraction of total mass.
