@@ -4,8 +4,17 @@ I set some different *hardsetZ*, but it seems that there's nothing different wit
 
 ![N1_hardsetZ_allTotmasses](images/N1_hardsetZ_allTotmasses.png)
 
-This figure shows how the *totmasses* changing with time for different *hardsetZ*, and it seems that there's nothing different.
+This figure shows how the *totmasses* from all sources changing with time for different *hardsetZ*, and it seems that there's nothing different.
 
 This *totmasses* is either gas or star mass as fraction of total mass.
 
+![N1_hardsetZ_all_metallicity.png](images/N1_hardsetZ_all_metallicity.png)
+
+This is the metallicity from all sources, it seems that there's nothing different.
+
 ![N1_hardsetZ_default_hardsetZ_totmasses](images/N1_hardsetZ_default_hardsetZ_totmasses.png)
+
+This is the result of default *hardsetZ*. The default *hardsetZ* is -1
+
+Then I test the result in the NuPyCEE.xu.
+
