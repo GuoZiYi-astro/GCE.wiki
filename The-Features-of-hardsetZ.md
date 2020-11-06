@@ -18,3 +18,10 @@ This is the result of default *hardsetZ*. The default *hardsetZ* is -1
 
 Then I test the result in the NuPyCEE.xu.
 
+First test the *hardsetZ* in kroupa type IMF.
+
+![N2_kroupa_hardsetZ_all_totmasses](images/N2_kroupa_all_totmasses.png)
+
+This figure is kind of strange for there's a very different line for hardetZ=0, so I set another series of *hardsetZ* without hardsetZ=0 to show more details for the results from other *hardsetZ*.
+
+
