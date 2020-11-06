@@ -30,12 +30,8 @@ This figure is the *totmasses* from all sources.
 
 This figure is kind of strange for there's a very different line for hardetZ=0, so I set another series of *hardsetZ* without hardsetZ=0 to show more details for the results from other *hardsetZ*.
 
-![N2_kroupa_hardsetZ_all_totmasses_2](images/N2_kroupa_totmasses_2.png)
+![N2_kroupa_hardsetZ_all_totmasses_2](images/N2_hardsetZ_kroupa_totmasses_2.png)
 
 This figure seems to be composed of two lines. I test it and find that the green line (hardsetZ=0.01) is the different one with others. In the other figures, this line is also different with others.
-
-
-
-![N2_kroupa_hardsetZ_totmasses_
 
 
