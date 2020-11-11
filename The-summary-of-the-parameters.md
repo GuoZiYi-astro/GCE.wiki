@@ -8,7 +8,10 @@ This is a summary list of the parameters in the NuPyCEE
 
  code | choices | meaning | remarks
 ------|---------|:--------|:--------
-in_out_control|True/False|True:chose the open box/False:chose the close box|
+in_out_control|True/False|True: choose the open box|
+SF_law|True/False|True: choose the SF model|
+DM_evolution|True/False|True: choose the MA model|
+
 
 ## Plot parameters
 
