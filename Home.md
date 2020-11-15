@@ -13,3 +13,12 @@ This is my dictionary page of the notes in my galactic chemical evolution studyi
 
 - [Note of python]()
 
+- [Tests: Jupyter-Notebooks](Tests-Jupyter-Notebooks)
+
+
+## TO-DO list:
+
+http://nugrid.github.io/NuPyCEE/SPHINX/build/html/omega.html
+
+http://nugrid.github.io/NuPyCEE/SPHINX/build/html/sygma.html
+
