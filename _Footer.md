@@ -1,1 +1,1 @@
-Here is the laboratory, the sobbing place. 
+Laboratory, the sobbing place. 
