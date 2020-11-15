@@ -1,5 +1,5 @@
 
-1. - [Note of Sygma and Omega](Test-on-Sygma-n-Omega.ipynb)
+1. - [Note of Sygma and Omega](Tests-on-Sygma-n-Omega.md)
 
 2. - [Note of some thing ]()
 
