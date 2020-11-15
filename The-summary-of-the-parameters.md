@@ -6,7 +6,7 @@ This is a summary list of the parameters in the NuPyCEE
 
 ## Input Parameters
 
- code | choices | meaning | remarks
+ parameter | options | function | remarks
 ------|---------|:--------|:--------
 in_out_control|True/False|True: choose the open box|
 SF_law|True/False|True: choose the SF model|
