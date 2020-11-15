@@ -4,13 +4,12 @@ This is my dictionary page of the notes in my galactic chemical evolution studyi
 
 ## My GCE Notes List:
 
-- [The features of NuPyCEE and NuPyCEE.xu](https://github.com/GuoZiYi-astro/GCE/wiki/The-Features-of-NuPyCEE-and-NuPyCEE.xu)
+- [Features of NuPyCEE and NuPyCEE.xu](https://github.com/GuoZiYi-astro/GCE/wiki/Features-of-NuPyCEE-and-NuPyCEE.xu)
 
 
 ## My Code Notes List:
 
-- [The note of vim](https://github.com/GuoZiYi-astro/GCE/wiki/The-Note-of-Vim)
+- [Note of vim](https://github.com/GuoZiYi-astro/GCE/wiki/Note-of-Vim)
 
-- [The note of python]()
+- [Note of python]()
 
-- [Test]()
