@@ -2,13 +2,22 @@ This is a summary list of the parameters in the NuPyCEE
 
 # SYGMA
 
+## Input Parameters
+
+ parameter | options | function | default | remarks
+------|---------|:--------|:--------|:--------
+iolevel|init|specifies the amount of output for testing purposes(up to 3)|0|
+mgal|float|the initial mass of gas in the simulation, the unit is Msun|1.6e11|
+dt|float|duration of the first timestep, the unit is year|1.0e6|if the special_timesteps>0, this is the duration of the first timestep;if not, this means the duration of each timestep. 
+special_timesteps|integer|Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation.|30|I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. 
+
 # OMEGA
 
 ## Input Parameters
 
  parameter | options | function | remarks
 ------|---------|:--------|:--------
-in_out_control|True/False|True: choose the open box|
+in_out_control|True/False|True: choose the open box;False:default, choose the close box|
 SF_law|True/False|True: choose the SF model|
 DM_evolution|True/False|True: choose the MA model|
 
