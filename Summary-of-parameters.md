@@ -10,7 +10,8 @@ iolevel|init|specifies the amount of output for testing purposes(up to 3)|0|
 mgal|float|the initial mass of gas in the simulation, the unit is Msun|1.6e11|
 dt|float|duration of the first timestep, the unit is year|1.0e6|if the special_timesteps>0, this is the duration of the first timestep;if not, this means the duration of each timestep. 
 special_timesteps|integer|Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation.|30|I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. 
-hardsetZ|float| | |HardsetZ only for the teaching notebook and it should not be used!
+hardsetZ|float| |make sure that the metallicity of peculiar yields is actually Z=0|HardsetZ only for the teaching notebook and it should not be used!
+
 
 
 # OMEGA
