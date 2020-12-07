@@ -11,9 +11,9 @@ mgal|float|the initial mass of gas in the simulation, the unit is Msun|1.6e11|
 dt|float|duration of the first timestep, the unit is year|1.0e6|if the special_timesteps>0, this is the duration of the first timestep;if not, this means the duration of each timestep. 
 special_timesteps|integer|Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation.|30|I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. 
 hardsetZ|float| |make sure that the metallicity of peculiar yields is actually Z=0|HardsetZ only for the teaching notebook and it should not be used!
-imf_type|'salpeter','chabrier','kroupa','alphaimf','lognoral'|'alphaimf' creates a custom IMF with a single power-law covering imf_bdys, user can set the alpha; 'lobnormal' creates an IMF of the form exp[1/(2 * 1^2) log[x / charMass]^2|'kroupa'|
+imf_type|'salpeter'<br>'chabrier'<br>'kroupa'<br>'alphaimf'<br>'lognoral'|'alphaimf' creates a custom IMF with a single power-law covering imf_bdys, user can set the alpha; 'lobnormal' creates an IMF of the form exp[1/(2 * 1^2) log[x / charMass]^2|'kroupa'|
 imf_bdys|list|set the upper and lower limits of the stars of the SSP (or IMF)|[0.1,100]|
-iniZ|0.0,0.0001,0.001,0.006,0.01,0.02|set the initial metallicity of the gas|0.02|iniZ=-1.0 means use non-default yield tables {what will happen?} [test result of iniZ=-1.0](https://github.com/GuoZiYi-astro/GCE/blob/ziyi/iniZ%3D-1.0.ipynb "test result")
+iniZ|0.0<br>0.0001<br>0.001<br>0.006<br>0.01<br>0.02|set the initial metallicity of the gas|0.02|iniZ=-1.0 means use non-default yield tables {what will happen?} [test result of iniZ=-1.0](https://github.com/GuoZiYi-astro/GCE/blob/ziyi/iniZ%3D-1.0.ipynb "test result")
 
 
 
