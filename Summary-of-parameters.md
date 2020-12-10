@@ -14,7 +14,9 @@ hardsetZ|float| |make sure that the metallicity of peculiar yields is actually Z
 imf_type|'salpeter'<br>'chabrier'<br>'kroupa'<br>'alphaimf'<br>'lognoral'|'alphaimf' creates a custom IMF with a single power-law covering imf_bdys, user can set the alpha; 'lobnormal' creates an IMF of the form exp[1/(2 * 1^2) log[x / charMass]^2|'kroupa'|
 imf_bdys|list|set the upper and lower limits of the stars of the SSP (or IMF)|[0.1,100]|
 iniZ|0.0<br>0.0001<br>0.001<br>0.006<br>0.01<br>0.02|set the initial metallicity of the gas|0.02|iniZ=-1.0 means use non-default yield tables {what will happen?} [test result of iniZ=-1.0](https://github.com/GuoZiYi-astro/GCE/blob/ziyi/iniZ%3D-1.0.ipynb "test result")
-
+table|string|path point the stellar yield tables. In the table, they plot the yield of different mass stars in different metallicity| 'yield_tables/agb_and_massive_stars_nugrid_MESAonly_fryer12delay.txt'|
+sn1a_on|boolean(True or False)|set if include the contribute of supernova Ia|True|
+iniabu_table|string|path point the table of initial isotopes' abundances in mass fraction|'yield_tables/iniabu/iniab2.0E-02GN93.ppn'|
 
 
 # OMEGA
