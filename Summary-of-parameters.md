@@ -29,11 +29,11 @@ nsmerger_table|string|path point the table of neutron star mergers' yield|'yield
 
 ## Input Parameters
 
- parameter | options | function | remarks
-------|---------|:--------|:--------
-in_out_control|True/False|True: choose the open box;False:default, choose the close box|
-SF_law|True/False|True: choose the SF model|
-DM_evolution|True/False|True: choose the MA model|
+ parameter | options | function | default | remarks
+------|---------|:--------|:--------|:-------
+in_out_control|boolean|True: choose the open box;False:default, choose the close box|False|
+SF_law|boolean|True: choose the SF model|False|
+DM_evolution|boolean|True: choose the MA model|False|
 
 
 ## Plot parameters
