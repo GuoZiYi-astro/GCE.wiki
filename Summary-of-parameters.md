@@ -9,7 +9,7 @@ This is a summary list of the parameters in the NuPyCEE
 iolevel|init|specifies the amount of output for testing purposes(up to 3)|0|
 mgal|float|the initial mass of gas in the simulation, the unit is Msun|1.6e11|
 dt|float|duration of the first timestep, the unit is year|1.0e6|if the special_timesteps>0, this is the duration of the first timestep;if not, this means the duration of each timestep. 
-special_timesteps|integer|Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation.|30|I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. 
+special_timesteps|integer|Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation.|30|I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. <br>And more definition of this parameter is in section 3 c [sygma_teaching_first_steps](https://github.com/GuoziYi-astro/GCE/blob/ziyi/sygma_teaching_first_steps.ipynb"first steps") 
 hardsetZ|float| |make sure that the metallicity of peculiar yields is actually Z=0|HardsetZ only for the teaching notebook and it should not be used!
 imf_type|'salpeter'<br>'chabrier'<br>'kroupa'<br>'alphaimf'<br>'lognoral'|'alphaimf' creates a custom IMF with a single power-law covering imf_bdys, user can set the alpha; 'lobnormal' creates an IMF of the form exp[1/(2 * 1^2) log[x / charMass]^2|'kroupa'|
 imf_bdys|list|set the upper and lower limits of the stars of the SSP (or IMF)|[0.1,100]|
@@ -17,6 +17,12 @@ iniZ|0.0<br>0.0001<br>0.001<br>0.006<br>0.01<br>0.02|set the initial metallicity
 table|string|path point the stellar yield tables. In the table, they plot the yield of different mass stars in different metallicity| 'yield_tables/agb_and_massive_stars_nugrid_MESAonly_fryer12delay.txt'|
 sn1a_on|boolean(True or False)|set if include the contribute of supernova Ia|True|
 iniabu_table|string|path point the table of initial isotopes' abundances in mass fraction|'yield_tables/iniabu/iniab2.0E-02GN93.ppn'|
+pop3_table|string|path point the table of pop3 stars' yield|'yield_tables/popIII_heger10.txt'|This parameter isn't shown in the note
+transitionmass|float|the transition mass of AGB to massive stars.|8.0|
+tend|float|the total duration of the simulation|13e9|
+ns_merger_on|boolean|set if include the contribute of the neutron star mergers|False|
+nsmerger_table|string|path point the table of neutron star mergers' yield|'yield_tables/r_process_rosswog_2014.txt'|
+
 
 
 # OMEGA
