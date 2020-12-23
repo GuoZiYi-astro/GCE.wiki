@@ -63,9 +63,9 @@
 
 - `:res <+/-number>` 设置横向分割线的位置（上移/下移几行）
 
-- `:vertical res <number> 设置竖向分割线的位置（在第几列）
+- `:vertical res <number>` 设置竖向分割线的位置（在第几列）
 
-- `:vertical res <+/-number> 设置竖向分割线的位置（上移/下移几列）
+- `:vertical res <+/-number>` 设置竖向分割线的位置（上移/下移几列）
 
 - `"a3yy` a 代表剪贴板a，26个字母都可以作为剪贴板的名字，3yy 表示从当前行复制3行
 
