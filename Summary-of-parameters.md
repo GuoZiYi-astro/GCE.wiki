@@ -23,6 +23,20 @@ tend|float|the total duration of the simulation|13e9|
 ns_merger_on|boolean|set if include the contribute of the neutron star mergers|False|
 nsmerger_table|string|path point the table of neutron star mergers' yield|'yield_tables/r_process_rosswog_2014.txt'|
 
+## Plot parameters
+
+* plot_totmasses()
+
+  Parameters:
+
+  + mass: string, 'gas' means the mass of the gas in ISM, 'stars' menas the mass of stars, and the default is 'gas'.
+
+  + norm: string, 'no' means do not normalize, 'ini' means to plot the fraction of the ejected mass to the initial total mass, 'current' means the ejected gas is seemed to be one and we can compare the fraction of gas from different sources to the current gas, default is 'no'.
+
+  + source: string, 'all' means the gas source is from all types of stars, 'agb' means the source is only AGB stars, 'sn1a' means the source is only SN1a, and 'massive' means that the source is only massive stars, and default is 'all'.
+
+  + log: boolean.  
+
 
 
 # OMEGA
