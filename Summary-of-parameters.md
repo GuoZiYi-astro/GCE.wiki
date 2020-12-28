@@ -54,6 +54,16 @@ stellar_param_on|boolean|set if reads in additional stellar parameter given in t
 in_out_control|boolean|True: choose the open box;False:default, choose the close box|False|
 SF_law|boolean|True: choose the SF model|False|
 DM_evolution|boolean|True: choose the MA model|False|
+iniZ|0.0<br>0.0001<br>0.001<br>0.006<br>0.01<br>0.02|set the initial metallicity of the gas|0.02|iniZ=-1.0 means use non-default yield tables {what will happen?} [test result of iniZ=-1.0](https://github.com/GuoZiYi-astro/GCE/blob/ziyi/iniZ%3D-1.0.ipynb "test result")
+galaxy|'milky_way'<br>'milky_way_cte'<br>'sculptor'<br>'carina'<br>'fornax'<br>'none'|this is the name of the target galaxy. This option will set the star formation history, stellar mass, and total mass. 'none' means the user can set the parameters by theirself.|'none'|'milky_way_cte' means use the MW's total mass and stellar mass, but with a constant star formation history.
+Z_trans|float|the deviding line between population III and population II|-1|
+table|string|path point the stellar yield tables. In the table, they plot the yield of different mass stars in different metallicity| 'yield_tables/agb_and_massive_stars_nugrid_MESAonly_fryer12delay.txt'|
+sfe|float|set the star formation efficiency present in the Kennicutt-Schmidt law|0.1|only used in the SF_law and DM_evolution modes.
+DM_evolution|boolean|using the Kennicutt-Schmidt star formation law, it assumes that the mass loading factor is influenced by the mass|False|
+mass_loading|float|set the ratio between the outflow rate and the star formation rate|1|
+nb_1a_per_m|float|the rate of the SNe Ia in a single stellar population|1e-3|
+special_timesteps|integer|Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation.|30|I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. <br>And more definition of this parameter is in section 3 c [sygma_teaching_first_steps](https://github.com/GuoziYi-astro/GCE/blob/ziyi/sygma_teaching_first_steps.ipynb"first steps") 
+
 
 
 ## Plot parameters
