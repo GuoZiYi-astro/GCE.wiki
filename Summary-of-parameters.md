@@ -22,6 +22,12 @@ transitionmass|float|the transition mass of AGB to massive stars.|8.0|
 tend|float|the total duration of the simulation|13e9|
 ns_merger_on|boolean|set if include the contribute of the neutron star mergers|False|
 nsmerger_table|string|path point the table of neutron star mergers' yield|'yield_tables/r_process_rosswog_2014.txt'|
+alphaimf|float|set the index of alpha IMF, dN/dM = constant * M^{-alphaimf}|2.35|
+sn1a_rate|'power_law'<br>'gauss'<br>'exp'<br>'maoz'|set the function of calculate the SN Ia rate|'power-law'|
+stellar_param_on|boolean|set if reads in additional stellar parameter given in table stellar_param_table|'True' for SYGMA, 'False' for OMEGA| (First steps with SYGMA)
+
+
+
 
 ## Plot parameters
 
