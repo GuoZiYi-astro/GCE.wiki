@@ -57,7 +57,7 @@ DM_evolution|boolean|True: choose the MA model|False|
 iniZ|0.0<br>0.0001<br>0.001<br>0.006<br>0.01<br>0.02|set the initial metallicity of the gas|0.02|iniZ=-1.0 means use non-default yield tables {what will happen?} [test result of iniZ=-1.0](https://github.com/GuoZiYi-astro/GCE/blob/ziyi/iniZ%3D-1.0.ipynb "test result")
 galaxy|'milky_way'<br>'milky_way_cte'<br>'sculptor'<br>'carina'<br>'fornax'<br>'none'|this is the name of the target galaxy. This option will set the star formation history, stellar mass, and total mass. 'none' means the user can set the parameters by theirself.|'none'|'milky_way_cte' means use the MW's total mass and stellar mass, but with a constant star formation history.
 Z_trans|float|the deviding line between population III and population II|-1|
-table|string|path point the stellar yield tables. In the table, they plot the yield of different mass stars in different metallicity| 'yield_tables/agb_and_<br>massive_stars_nugrid_<br>MESAonly_fryer12delay.txt'|
+table|string|path point the stellar yield tables. In the table, they plot the yield of different mass stars in different metallicity| 'yield_tables/<br>agb_and_<br>massive_stars_<br>nugrid_MESAonly_<br>fryer12delay.txt'|
 sfe|float|set the star formation efficiency present in the Kennicutt-Schmidt law|0.1|only used in the SF_law and DM_evolution modes.
 DM_evolution|boolean|using the Kennicutt-Schmidt star formation law, it assumes that the mass loading factor is influenced by the mass|False|
 mass_loading|float|set the ratio between the outflow rate and the star formation rate|1|
