@@ -79,3 +79,15 @@
 
 
 ## [VIM查找和替换命令](https://www.jianshu.com/p/b3b2f04c1897)
+
+## VIM visual 模式相关技巧 [1](https://coolshell.cn/articles/5426.html)[2](https://blog.51cto.com/tianya23/795084)[3](https://blog.csdn.net/hanpingxue/article/details/38438943)
+
+- 进入：normal 模式下 按 `v` 进入默认的visual 模式， 按`V`进入visual line 模式， 按`<C-v>`进入visual block 模式。
+
+- 整列删除： visual block 模式下选中整列，按`d`。(注意：如果按`D`，则删除此列及此列之后的所有列)
+
+- 整列添加： visual block 模式下选中整列，按`shift-i`进入insert 模式，键入需要添加的字符，按`Esc`。
+
+- 整列替换： visual block 模式下选中整列，按`c`进入insert 模式，键入需要添加的字符，按`Esc`。
+
+- 缩进：在Esc 模式下，`: set sw=[number]` 设置缩进格数。随后在visual 模式下选中多行，按`>`和`<`手动缩进和取消缩进，按`=`自动缩进。
