@@ -1,4 +1,4 @@
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/agb_and_massive_stars_K10_LC18_Ravg.txt
+agb_and_massive_stars_K10_LC18_Ravg.txt
 H Table: (M=1.0,Z=0.02)
 
 H Lifetime: 1.178e+10
@@ -1535,7 +1535,7 @@ H Mfinal: 7.883e+01
 
 &Isotopes &Yields     &X0         &Z  &A  
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/sn1a_ivo13_stable_z.txt
+sn1a_ivo13_stable_z.txt
 H Seitenzahl et al. 2012, Table 2
 
 H N=100 
@@ -1544,7 +1544,7 @@ H N=100
 
 &C-12      &3.04E-03  &3.10e-03  &3.15e-03  &3.16e-03  
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/agb_and_massive_stars_portinari98_marigo01.txt
+agb_and_massive_stars_portinari98_marigo01.txt
 H Table: (M=0.837,Z=0.02)
 
 H Lifetime: 2.374E+10
@@ -2337,7 +2337,7 @@ H Mfinal: 3.527E+01
 
 &Isotopes &Yields     &X0         &Z  &A  
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/agb_and_massive_stars_nugrid_N13.txt
+agb_and_massive_stars_nugrid_N13.txt
 H Table: (M=1.0,Z=0.02)
 
 H Lifetime: 1.215E+10
@@ -2818,7 +2818,7 @@ H Mfinal: 4.345E+00
 
 &Isotopes &Yields    &Z &A 
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/sn1a_ivo12_mix_z.txt
+sn1a_ivo12_mix_z.txt
 H Seitenzahl et al. 2012, Table 2
 
 H N=100 
@@ -2827,7 +2827,7 @@ H N=100
 
 &C-12      &3.04E-03  &3.10e-03  &3.15e-03  &3.16e-03  
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/agb_and_massive_stars_C15_N13_0_5_HNe.txt
+agb_and_massive_stars_C15_N13_0_5_HNe.txt
 H Table: (M=1.3,Z=0.05)
 
 H Lifetime: 4.760e+09
@@ -4268,7 +4268,7 @@ H Mfinal: 6.530e+00
 
 &Isotopes &Yields     &X0         &Z &A
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/agb_and_massive_stars_K10_K06_0.0HNe.txt
+agb_and_massive_stars_K10_K06_0.0HNe.txt
 H Table: (M=1.0,Z=0.02)
 
 H Lifetime: 1.178e+10
@@ -5149,7 +5149,7 @@ H Mfinal: 3.170e+00
 
 &Isotopes &Yields     &X0         &Z  &A  
 
-/home/ziyi/PostGraduate/GCE/N3/NuPyCEE/yield_tables/agb_and_massive_stars_h1_origin.txt
+agb_and_massive_stars_h1_origin.txt
 H Table: (M=1.0,Z=0.02)
 
 H Lifetime: 1.177E+10
