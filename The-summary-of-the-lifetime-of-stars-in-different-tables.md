@@ -15,3 +15,4 @@ Here is a version without arrange.[lifetime of stars](https://github.com/GuoZiYi
  2.0 | 1.418e9 | 6.201e-1 | 0
  3.0 | 4.820e8 | 6.420e-1 | 0
  4.0 | 2.151e8 | 8.180e-1 | 0
+

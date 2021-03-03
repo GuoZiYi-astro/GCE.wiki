@@ -29,6 +29,7 @@ dt_split_info | numpy array | set the dt as piecewise functions <br> example: dt
 imf_yields_range | list | the range of the stars that contribute to stellar ejecta | [1,30] | I have some questions about this parameter
 imf_bdys_pop3 | list | the mass limit of pop III stars | [0.1,100] | 
 imf_yields_range_pop3 | list | the mass range of the Pop III stars contribute to the ejecta | [10,30] | from Heger et al. (2010) 
+imf_pop3_char_mass | float | the characteristic mass in a log normal IMF distribution | 40.0 | 
 
 
   
