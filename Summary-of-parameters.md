@@ -8,8 +8,8 @@ This is a summary list of the parameters in the NuPyCEE
  ------ | --------- | :-------- | :-------- | :--------
 iolevel | init | specifies the amount of output for testing purposes(up to 3) | 0 | 
 mgal | float | the initial mass of gas in the simulation, the unit is Msun | 1.6e11 | 
-dt | float | duration of the first timestep, the unit is year | 1.0e6 | if the special_timesteps>0, this is the duration of the first timestep;if not, this means the duration of each timestep. 
-special_timesteps | integer | Number of special timesteps. If it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation. | 30 | I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. <br>And more definition of this parameter is in section 3 c [sygma_teaching_first_steps](https://github.com/GuoziYi-astro/GCE/blob/ziyi/sygma_teaching_first_steps.ipynb"first steps") 
+dt | float | if there is an active special_timesteps: <br>this is the duration of first timestep.<br> if there is an inactive special_timestep: <br>this is the duration for each timestep | 1.0e6 | if the special_timesteps>0, this is the duration of the first timestep;if not, this means the duration of each timestep. 
+special_timesteps | integer | number of special timesteps, if it>0, it is activated, and use a logarithm timestep scheme which increases the duration of timesteps thourghout the simulation | 30 | I cannot understand what the code means, but when the special_timesteps<=0, there's no special_timesteps in the step; vice, versa. <br>And more definition of this parameter is in section 3 c [sygma_teaching_first_steps](https://github.com/GuoziYi-astro/GCE/blob/ziyi/sygma_teaching_first_steps.ipynb"first steps") 
 hardsetZ | float |   | make sure that the metallicity<br> of peculiar yields is actually<br> Z=0 | HardsetZ only for the teaching notebook and it should not be used!
 imf_type | 'salpeter'<br>'chabrier'<br>'kroupa'<br>'alphaimf'<br>'lognoral' | 'alphaimf' creates a custom IMF with a single power-law covering imf_bdys, user can set the alpha; 'lobnormal' creates an IMF of the form exp[1/(2 * 1^2) log[x / charMass]^2 | 'kroupa' | 
 imf_bdys | list | set the upper and lower limits of the stars of the SSP (or IMF) | [0.1,100] | 
@@ -29,7 +29,8 @@ dt_split_info | numpy array | set the dt as piecewise functions <br> example: dt
 imf_yields_range | list | the range of the stars that contribute to stellar ejecta | [1,30] | I have some questions about this parameter
 imf_bdys_pop3 | list | the mass limit of pop III stars | [0.1,100] | 
 imf_yields_range_pop3 | list | the mass range of the Pop III stars contribute to the ejecta | [10,30] | from Heger et al. (2010) 
-imf_pop3_char_mass | float | the characteristic mass in a log normal IMF distribution | 40.0 | 
+imf_pop3_char_mass | float | the characteristic mass in a log normal IMF distribution | 40.0 | what is the 'characteristic mass'?
+high_mass_extropolation | 'copy' <br> 'scale' <br> 'extrapolate' | this is the parameter to define how to caculate the yield of stars more massive than most massive stars in the yield tables. <br> copy --- This will apply the yields of the most massive model to all more massive stars. <br> scale --- This will scale the yields of the most massive model using the relation between the total ejected mass and the initial stellar mass, and the relation is from the interpolation of the two most massive models. <br> extrapolate --- This will extrapolate the coefficients taken from the interpolation of the two most massive models | 'copy' | what is the different between 'scale' and 'extrapolate' ?
 
 
   
