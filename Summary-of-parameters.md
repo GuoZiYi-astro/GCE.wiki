@@ -75,6 +75,10 @@ special_timesteps | integer | Number of special timesteps. If it>0, it is activa
 
 ## Plot parameters
 
- code  |  xaxis  |  yaxis  |  plot meaning  |  remarks
------- | ------- | ------- | :------------- | :--------
-dark_matter | 
+* plot_mass()
+
+  In this function
+
+  Parameters:
+
+  +  
