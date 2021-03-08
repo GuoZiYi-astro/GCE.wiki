@@ -31,6 +31,14 @@ imf_bdys_pop3 | list | the mass limit of pop III stars | [0.1,100] |
 imf_yields_range_pop3 | list | the mass range of the Pop III stars contribute to the ejecta | [10,30] | from Heger et al. (2010) 
 imf_pop3_char_mass | float | the characteristic mass in a log normal IMF distribution | 40.0 | what is the 'characteristic mass'?
 high_mass_extropolation | 'copy' <br> 'scale' <br> 'extrapolate' | this is the parameter to define how to caculate the yield of stars more massive than most massive stars in the yield tables. <br> copy --- This will apply the yields of the most massive model to all more massive stars. <br> scale --- This will scale the yields of the most massive model using the relation between the total ejected mass and the initial stellar mass, and the relation is from the interpolation of the two most massive models. <br> extrapolate --- This will extrapolate the coefficients taken from the interpolation of the two most massive models | 'copy' | what is the different between 'scale' and 'extrapolate' ?
+Z_trans | float | the deviding line between population III and population II | -1 (not active) |
+sn1a_energy | float | the energy ejected by single SNIa event | 1e51 | units is erg
+f_binary | float | binary fraction for massive stars, this is also the total number of neutron star mergers in a simple stellar population | 1.0 |
+f_merger | float | fraction of neutron star mergers in massive binary systems in a SSP | 0.0008 |
+beta_pow | float | if the SN Ia rate is power law to t, this define the slope: <br> R = constant * t^-beta_pow | -1.0 | 
+gauss_dtd | list | the first number is to define the characteristic time, also the gaussian center ; the second number is to define the width of the distribution | [3.3e9,6.6e8] | I'm not very sure this is used to define what gauss, but the unit is yrs 
+exp_dtd | float | this is the charateristic delay time for the e-folding DTD |  | no default value! need test
+
 
 
   
