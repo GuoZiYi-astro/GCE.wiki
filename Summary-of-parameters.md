@@ -38,6 +38,12 @@ f_merger | float | fraction of neutron star mergers in massive binary systems in
 beta_pow | float | if the SN Ia rate is power law to t, this define the slope: <br> R = constant * t^-beta_pow | -1.0 | 
 gauss_dtd | list | the first number is to define the characteristic time, also the gaussian center ; the second number is to define the width of the distribution | [3.3e9,6.6e8] | I'm not very sure this is used to define what gauss, but the unit is yrs 
 exp_dtd | float | this is the charateristic delay time for the e-folding DTD |  | no default value! need test
+nb_1a_per_m | float | the rate of the SNe Ia in a single stellar population | 1e-3 | 
+direct_norm_1a | float | normalization coefficient for SN Ia rate integral | deactived | when this function is used, it will replace the nb_1a_per_m
+exclude_masses | list | the mass list that need to be exclude from the simulation | [] | 
+sn1a_table | string | the yield table for SNe Ia | 'yield_table/r_process_rosswog_2014.txt' | reference: Rosswog et al. 2013 
+
+ 
 
 
 
