@@ -42,7 +42,8 @@ nb_1a_per_m | float | the rate of the SNe Ia in a single stellar population | 1e
 direct_norm_1a | float | normalization coefficient for SN Ia rate integral | deactived | when this function is used, it will replace the nb_1a_per_m
 exclude_masses | list | the mass list that need to be exclude from the simulation | [] | 
 sn1a_table | string | the yield table for SNe Ia | 'yield_table/r_process_rosswog_2014.txt' | reference: Rosswog et al. 2013 
-
+yield_tables_dir | string | the custom directory that includes yields, and this will invalidate the default yield table | '' | 
+yield_terp | 'None' <br> 'lin' <br> 'wiersma' | 'None' means no yield interpolation of total ejecta; <br> 'lin' means simple linear yield interpolation; <br> 'wiersma' is an interpolation method use net yields. If the netyields_on is True, this will give net yields; if the netyields_on is False, model will calculates net yields from given x0 in yield table | 'lin' | 
  
 
 
